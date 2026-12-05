@@ -1,0 +1,3 @@
+1001|Rahul Shah|Savings|9876543210
+1002|Priya Mehta|Current|9876543211
+1003|Amit Patel|Savings|9876500000
